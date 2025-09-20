@@ -1,0 +1,600 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    text-rendering: optimizeSpeed;
+  
+    color: var(--text-color);
+  }
+  *::-moz-selection {
+    color: var(--ui-element-color) !important;
+    background: var(--text-color) !important;
+  }
+  *::selection {
+    color: var(--ui-element-color) !important;
+    background: var(--text-color) !important;
+  }
+  
+  *:focus {
+    outline: none;
+  }
+  
+  *::-moz-selection {
+    color: var(--primaryLight);
+    background: var(--primaryDark);
+  }
+  
+  *::selection {
+    color: var(--primaryLight);
+    background: var(--primaryDark);
+  }
+  
+
+html, body{
+   
+    height: 100%;
+    width: 100%;
+  
+}
+html ::-webkit-scrollbar,
+body ::-webkit-scrollbar {
+  width: 5px;
+}
+
+
+ 
+.main{
+    position: relative;
+    overflow: hidden;
+   background-color: black;
+   
+   
+}
+.navbar{
+    scroll-behavior: smooth;
+   
+    height: 5rem;
+    width: 100%;
+    display: flex;
+    align-content: space-between;
+    padding: .5rem;
+    color: white;
+    
+}
+
+
+
+.left{
+    font-family: "Neue Machina";
+    margin-left: 4rem;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    
+}
+
+
+.left h3{
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.right h4{
+   
+    
+    font-weight: 500;
+}
+
+.left img{
+    height: 2vw;
+   margin-top: .8rem;
+   
+}
+
+.right{
+    margin-right: 1rem;
+    font-family: "Neue Machina";
+    font-size: .9rem;
+    font-weight: 200;
+    height: 10vh;
+    width: 48%;
+    display: flex;
+    gap: 3rem;
+    padding: 1rem;
+    
+}
+.right .btn{
+    background-color:  #24cfa6;
+    border-radius: .4rem;
+    
+}
+
+.right button{
+    font-weight: 500;
+    height: 2.3rem;
+    font-size: 1rem;
+    width: 5.8rem;
+    margin-top: -.5rem;
+    border: none;
+    color: black;
+}
+
+.home{
+    position: relative;
+    height: 90vh;
+    width: 100%;
+    
+
+}
+
+.text{
+  
+  position: absolute;
+    height: 65vh;
+    width: 60%;
+    
+   margin-top: .1rem;
+  padding: 5rem 4rem;
+  left: 22%;
+  top: 6%;
+  text-transform: lowercase;
+  line-height: 4.2rem;
+  color: white;
+
+}
+.w{
+    text-transform: capitalize;
+}
+
+.text .h1{
+    font-family: "Neue Machina";
+   
+    font-size: 4.8rem;
+  margin-left: 5.8rem;
+    font-weight: 500;
+    
+}
+.text .h2{   
+    font-family: "Neue Machina";
+  
+   
+    
+    font-size: 4.8rem;
+  margin-left: 1rem;
+    font-weight: 500;
+}
+.text .h3{
+    font-family: "Neue Machina";
+    
+    
+    font-size: 4.8rem;
+  margin-left: 6rem;
+    font-weight: 500;
+}
+.spn{
+    
+  color:  #24cfa6;
+}
+.text .btn:hover{
+    background-color: #80e13b;
+}
+
+.text .btn{
+    font-size: 1.5rem;
+    padding: .2rem;
+    margin-top: 3.5rem;
+   
+    width: 22rem;
+    height: 3rem;
+    margin-left: 12rem;
+  border-radius: 8px;
+    border: none;
+    background-color:  #24cfa6;
+    color: black;
+
+   
+}
+
+.smalltext{
+    position: relative;
+    height: 10rem;
+    width: 20rem;
+    font-size: "Juana";
+    left: 72%;
+    padding: 1.6rem;
+    top: 44%;
+    letter-spacing: .002rem;
+}
+
+.smalltext h4{
+    font-size: .9rem;
+    font-weight: 500;
+    color: white;
+    
+}
+
+.under{
+    position: relative;
+    height: 10vw;
+    width: 48vw;
+    font-family: "Neue Machina";
+    left: 28%;
+    top: 59%;
+    display: flex;
+    gap: 8rem;
+    padding: 2rem;
+}
+
+.under .fst, .scnd, .trd{
+     color: white;
+    
+
+}
+ h1{
+    margin-left: 1.9rem;
+}
+
+.scndpg{
+    margin-top: 9rem;
+    height: 50rem;
+    width: 100%;
+    
+}
+
+.scndpg .txt{
+    font-family: "Neue Machina";
+  
+    position: relative;
+    height: 22vh;
+    width: 50vw;
+ text-transform: lowercase;
+    padding: 2rem;
+    left: 26%;
+    color: white;
+    font-size: 2.4rem;
+    word-spacing: 0.03vw;
+
+}
+.txt .spn {
+    margin-left: 6rem;
+
+}
+
+.vid{
+    z-index: 9999;
+   
+}
+.vid h2{
+    color: white;
+}
+.scndpg .vid{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    top: 31%;
+    left: 50%;
+    position: relative;
+    height: 60%;
+    width: 55%;
+    border-radius: 18%;
+    /* left: 23%; */
+   
+}
+
+.trds .btns{
+    position: relative;
+    height: 3rem;
+    width:16rem;
+  margin-top: 3rem;
+    left: 43%;
+    border-radius: .6rem;
+   
+    background-color:  #24cfa6;
+    border: none;
+    font-size: 1.3rem;
+    font-weight: 500;
+
+
+}
+.trdss{
+   
+    height: 56vw;
+    width: 100%;
+   
+    
+
+}
+
+.ab{
+    display: flex;
+    gap: 1.6rem;
+    margin-top: 3rem;
+}
+
+.trdss .txt{
+   color: white;
+    height: 7vw;
+    width: 100%;
+  font-size:3.2rem;
+  padding: 2rem;
+}
+
+.trdss .a{
+    position:relative;
+   
+    height: 35rem;
+    left: 5%;
+    top: 12%;
+    width:20.5rem;
+    background-color: #2C2C2C;
+    border-radius: 1rem;
+}
+.a .p{
+    height:13rem;
+    width: 100%;
+    border-radius: 1rem;
+    object-fit: cover;
+    
+}
+.a .txts{
+    height: 5rem;
+    
+    width: 100%;
+    padding: .9rem;
+}
+
+.txts a{
+  
+    font-size: 1.4rem;
+    text-decoration: none;
+    color: white;
+
+}
+
+.txtts {
+    height: 2rem;
+    width: 100%;
+  color:#7c7c7c;
+    padding: .1rem .8rem;
+    font-size: 1.2rem;
+    
+}
+
+.gts{
+    height: 7.5rem;
+    width: 100%;
+   
+    padding: .4rem;
+    
+   
+}
+.gts .btnss {
+  margin: .2rem;
+}
+.gts .bt{
+    margin-top: .6rem;
+}
+.gts .btnss, .bt{
+    background-color:#121212;
+   height: 2.2rem;
+   width: 9rem;
+   padding: .5rem;
+   color: white;
+   border-radius: 7px;
+   border: none;
+ 
+}
+
+
+.pt{
+
+    height: 3rem;
+    width: 100%;
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    color: rgb(247, 244, 244);
+}
+.bb{
+    height: 3rem;
+    width: 100%;
+   
+    margin-top: 3rem;
+    
+}
+.bb button{
+    padding: .5rem;
+    height: 3rem;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    font-size: 1.8rem;
+    font-weight: 600;
+    background-color:  #24cfa6;
+}
+.frth{
+    height: 50rem;
+    width: 100%;
+
+}
+
+.frth .tx{
+    position: relative;
+    left: 28%;
+    top: 5%;
+    height: 10rem;
+    width: 43rem;
+   color: white;
+    font-size: 3.6rem;
+    padding: 1rem;
+}
+.tx h2{
+    margin-left: 8.2rem;
+    font-size: 3.6rem;
+    font-weight: 200;
+    margin-top: -.8rem;
+
+}
+.frth .im{
+    position: relative;
+    height: 8rem;
+    width: 40rem;
+   
+    top: 5rem;
+    left: 30rem;
+    display: flex;
+    gap: 4rem;
+    padding: .2rem;
+}
+.frth .imm{
+    position: relative;
+    height: 8rem;
+    width: 40rem;
+   margin-top: 1.6rem;
+    top: 5rem;
+    left: 20rem;
+    display: flex;
+    gap: 4rem;
+    padding: .2rem;
+}
+.bton{
+    position: relative;
+    left: 40%;
+    top: 25%;
+    height: 3rem;
+    width: 16rem;
+   
+    border-radius: 8px;
+    color: black;
+    font-size: 1.3rem;
+    font-weight: 500;
+    background-color:  #24cfa6;
+}
+
+hr { 
+    opacity: .4;
+    display: block;
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+    margin-left: 4rem;
+    margin-right: 4rem;
+  
+  } 
+  .ffth {
+    display: flex;
+    height: 50vh;
+    width: 100%;
+  
+    gap: 2rem;
+    justify-content: space-between;
+}
+
+.ffth .ffs, .ssn, .ttr, .ffr{
+    height: 25rem;
+    width: 22rem;
+    color: white;
+   
+}
+
+.ffs{
+    padding: 5rem 2.5rem;
+    justify-content: center;
+    align-items: center;
+  
+}
+.ffs .upi{
+    margin-left: 1rem;
+    height: 4rem;
+    margin-top: 1rem;
+}
+.ffs .ttx{
+    margin-left: 1rem;
+    margin-top: 1rem;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.icn img:hover{
+    background-color: #8ceef0;
+
+border-radius: 6px;
+}
+.icn img{
+    height: 2rem;
+    margin-left: 1.2rem;
+   
+    background: none;
+    background-color: transparent;
+    padding: .2rem;
+}
+
+.ffs .icn{
+    margin-top: 1rem;
+    display: flex;
+    height: 2.1rem;
+ 
+  
+}
+
+.ssn{
+  font-family: "Juana";
+   justify-content: center;
+   align-items: center;
+   
+   
+}
+
+.h:hover{
+    color:  #24cfa6;
+}
+.ssn .h, .ttr .h{
+    position: relative;
+    
+  left:37%;
+  top: 16%;
+    text-decoration: none;
+   font-weight: 400;
+    margin-top: .8rem;
+    font-size: .95rem;
+    
+}
+
+#c{
+    left: 6.7rem;
+}
+.ssn .cp, .ttr .cp, .ffr .cp{
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    left: 8rem;
+}
+.ffr a, .cp{
+
+  position: relative;
+  left: 30%;
+  top: 16%;
+  text-decoration: none;
+  font-weight: 400;
+   margin-top: 1rem;
+   font-size: 1rem;
+}
+
+.sst{
+    padding: .8rem;
+    position: relative;
+    height: 5rem;
+    width: 25rem;
+   color: white;
+    left: 40%;
+}
+.sst .h{
+    position: relative;
+    left: 12%;
+}
